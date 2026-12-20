@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DARAXTLI DO'KON — Erkaklar Kiyimlari</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Kursor orqasidan yuruvchi oq matoviy yorug'lik -->
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Kirish animatsiyasi (Preloader) -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="logo-anim-wrap">
+        <!-- Rasmdagidek aniq daraxtli ilgich logotipi -->
+        <svg class="brand-logo-svg" viewBox="0 0 320 220" width="220" height="152" aria-label="DARAXTLI DO'KON logo">
+          <g class="tree-crown">
+            <ellipse cx="160" cy="34" rx="10" ry="6" transform="rotate(-10 160 34)" fill="#78c437" />
+            <ellipse cx="140" cy="40" rx="11" ry="6" transform="rotate(-35 140 40)" fill="#5ea929" />
+            <ellipse cx="180" cy="40" rx="11" ry="6" transform="rotate(35 180 40)" fill="#8ad442" />
+            <ellipse cx="122" cy="54" rx="12" ry="6" transform="rotate(-48 122 54)" fill="#4b8e20" />
+            <ellipse cx="198" cy="54" rx="12" ry="6" transform="rotate(48 198 54)" fill="#6ec034" />
+            <ellipse cx="150" cy="52" rx="10" ry="5.5" transform="rotate(-20 150 52)" fill="#8cd644" />
+            <ellipse cx="171" cy="53" rx="10" ry="5.5" transform="rotate(18 171 53)" fill="#58a327" />
+            <ellipse cx="110" cy="70" rx="12" ry="6" transform="rotate(-62 110 70)" fill="#6db931" />
+            <ellipse cx="210" cy="70" rx="12" ry="6" transform="rotate(62 210 70)" fill="#4a8d21" />
+            <ellipse cx="132" cy="68" rx="11" ry="5.5" transform="rotate(-30 132 68)" fill="#91db48" />
+            <ellipse cx="188" cy="68" rx="11" ry="5.5" transform="rotate(30 188 68)" fill="#69ba2e" />
+            <ellipse cx="160" cy="68" rx="10" ry="5" transform="rotate(5 160 68)" fill="#4d9122" />
+            <ellipse cx="120" cy="84" rx="10" ry="5" transform="rotate(-40 120 84)" fill="#7ac93a" />
+            <ellipse cx="200" cy="84" rx="10" ry="5" transform="rotate(40 200 84)" fill="#5ca729" />
+            <ellipse cx="144" cy="84" rx="9" ry="4.5" transform="rotate(-15 144 84)" fill="#498c20" />
+            <ellipse cx="176" cy="84" rx="9" ry="4.5" transform="rotate(15 176 84)" fill="#86d140" />
+          </g>
+          <g class="tree-trunk" stroke="#9b5c2e" stroke-linecap="round" fill="none">
+            <path d="M160 116 L160 64" stroke-width="8" />
+            <path d="M160 98 L134 72" stroke-width="5.5" />
+            <path d="M160 98 L186 72" stroke-width="5.5" />
+            <path d="M160 84 L142 54" stroke-width="4.5" />
+            <path d="M160 84 L178 54" stroke-width="4.5" />
+            <path d="M134 72 L116 70" stroke-width="3.5" />
+            <path d="M186 72 L204 70" stroke-width="3.5" />
+            <path d="M148 64 L134 45" stroke-width="3" />
+            <path d="M172 64 L186 45" stroke-width="3" />
+          </g>
+          <path class="hanger-hook" d="M160 112 C160 118 148 119 148 128 C148 135 160 137 160 144" fill="none" stroke="#9b5c2e" stroke-width="7.5" stroke-linecap="round" />
+          <path class="hanger-body" d="M160 144 L66 184 Q56 189 68 193 L252 193 Q264 189 254 184 Z" fill="none" stroke="#9b5c2e" stroke-width="9" stroke-linejoin="round" />
+        </svg>
+
+        <div class="logo-title-box">
+          <span class="logo-main-text">DARAXTLI DO‘KON</span>
+          <svg class="logo-arc-svg" viewBox="0 0 260 18" width="240" height="16" aria-hidden="true">
+            <path d="M8 14 Q130 2 252 14" fill="none" stroke="#6ec034" stroke-width="4" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+      <h1 id="welcome-text" class="welcome-heading">Welcome to DARAXTLI DO'KON</h1>
+    </div>
+  </div>
+
+  <!-- Liquid Glass Navbar (Desktop tepada, Mobilda pastda) -->
+  <header id="navbar" class="liquid-glass navbar">
+    <a href="#sec-about" id="nav-logo-btn" class="nav-brand" title="Admin panel uchun 2 marta bosing">
+      <svg class="nav-logo-svg" viewBox="0 0 320 220" width="44" height="32" aria-label="DARAXTLI DO'KON">
+        <g>
+          <ellipse cx="160" cy="34" rx="11" ry="6.5" transform="rotate(-10 160 34)" fill="#78c437" />
+          <ellipse cx="138" cy="42" rx="12" ry="6.5" transform="rotate(-35 138 42)" fill="#5ea929" />
+          <ellipse cx="182" cy="42" rx="12" ry="6.5" transform="rotate(35 182 42)" fill="#8ad442" />
+          <ellipse cx="120" cy="58" rx="13" ry="6.5" transform="rotate(-48 120 58)" fill="#4b8e20" />
+          <ellipse cx="200" cy="58" rx="13" ry="6.5" transform="rotate(48 200 58)" fill="#6ec034" />
+          <ellipse cx="110" cy="74" rx="12" ry="6" transform="rotate(-60 110 74)" fill="#6db931" />
+          <ellipse cx="210" cy="74" rx="12" ry="6" transform="rotate(60 210 74)" fill="#4a8d21" />
+          <ellipse cx="145" cy="62" rx="11" ry="5.5" fill="#91db48" />
+          <ellipse cx="176" cy="64" rx="11" ry="5.5" fill="#69ba2e" />
+        </g>
+        <g stroke="#9b5c2e" stroke-linecap="round" fill="none">
+          <path d="M160 116 L160 64" stroke-width="10" />
+          <path d="M160 98 L134 72" stroke-width="7" />
+          <path d="M160 98 L186 72" stroke-width="7" />
+          <path d="M160 84 L142 54" stroke-width="6" />
+          <path d="M160 84 L178 54" stroke-width="6" />
+        </g>
+        <path d="M160 112 C160 118 148 119 148 128 C148 135 160 137 160 144" fill="none" stroke="#9b5c2e" stroke-width="9" stroke-linecap="round" />
+        <path d="M160 144 L66 184 Q56 189 68 193 L252 193 Q264 189 254 184 Z" fill="none" stroke="#9b5c2e" stroke-width="11" stroke-linejoin="round" />
+      </svg>
+      <span data-i18n="brandName">DARAXTLI DO'KON</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#sec-about" data-i18n="navAbout">Do'kon</a>
+      <a href="#sec-tops" data-i18n="navTops">Tepa</a>
+      <a href="#sec-bottoms" data-i18n="navBottoms">Shimlar</a>
+      <a href="#sec-shoes" data-i18n="navShoes">Oyoq kiyim</a>
+      <a href="#sec-sale" data-i18n="navSale">Skidka</a>
+    </nav>
+
+    <div class="nav-actions">
+      <!-- Til tanlagich: qora fon va oq yozuv -->
+      <select id="lang-select" class="lang-select-dark" aria-label="Tilni tanlash">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+
+      <button id="theme-toggle" class="glass-btn" type="button" title="Tema">🌓</button>
+
+      <button id="open-cart-btn" class="glass-btn cart-btn" type="button">
+        🛒 <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- 1-BO'LIM: Do'kon haqida (Xarita + Ma'lumotlar + Holat) -->
+    <section id="sec-about" class="section-block anim-reveal">
+      <div class="hero-card glass-panel">
+        <div class="hero-top-row">
+          <div class="hero-badge" data-i18n="heroBadge">PREMIUM ERKAKLAR MODASI</div>
+          <!-- Do'kon ochiq / yopiq holati -->
+          <div id="store-status-display" class="store-status-badge status-open">Do'kon ochildi</div>
+        </div>
+
+        <h2 class="section-title" data-i18n="sec1Title">1. Do'kon haqida — DARAXTLI DO'KON</h2>
+
+        <div class="about-map-layout">
+          <!-- Ma'lumotlar oldidagi xarita -->
+          <div class="map-card">
+            <div class="map-top-label">
+              <span>📍</span>
+              <strong id="map-header-address">Andijon shahar, Milliy tiklanish ko'chasi, 13A</strong>
+            </div>
+            <div class="map-frame-wrap">
+              <iframe
+                id="store-map-iframe"
+                class="map-iframe"
+                title="Do'kon joylashuv xaritasi"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=72.3250%2C40.7650%2C72.3600%2C40.7900&layer=mapnik&marker=40.7775%2C72.3425">
+              </iframe>
+              <div class="map-address-pin">
+                <strong>DARAXTLI DO'KON</strong>
+                <span id="map-pin-address">Andijon shahar, Milliy tiklanish ko'chasi, 13A</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Do'kon ma'lumotlari -->
+          <div class="about-details-col">
+            <p class="hero-praise" data-i18n="brandPraise">
+              DARAXTLI DO‘KON — bu zamonaviy erkaklar uslubi, tabiiy va mustahkam matolar hamda mukammal bichim uyg‘unligidir. Har bir kiyim erkak kishining o‘ziga bo‘lgan ishonchini oshirish, kundalik hayotda va maxsus uchrashuvlarda yuqori qulaylik hamda nafis ko‘rinish berish uchun tanlanadi.
+            </p>
+
+            <div class="info-grid">
+              <div class="info-box">
+                <strong data-i18n="addressLabel">Manzil:</strong>
+                <p id="about-address-text">Andijon shahar, Milliy tiklanish ko'chasi, 13A</p>
+              </div>
+              <div class="info-box">
+                <strong data-i18n="instagramLabel">Instagram:</strong>
+                <p><a id="about-instagram-link" href="https://instagram.com/daraxtli_do'kon" target="_blank" rel="noopener">https://instagram.com/daraxtli_do'kon</a></p>
+              </div>
+              <div class="info-box">
+                <strong data-i18n="phonesLabel">Telefon raqamlar:</strong>
+                <p id="about-phones-list" class="phones-list">
+                  <a href="tel:+998918767066">+998918767066</a>
+                  <a href="tel:+998902116565">+998902116565</a>
+                  <a href="tel:+998906255355">+998906255355</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-BO'LIM: Tepa qismi -->
+    <section id="sec-tops" class="section-block anim-reveal">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="sec2Title">2. Tepa qismi</h2>
+        <div class="sub-filters" data-section="tops">
+          <button class="chip active" data-sub="all" data-i18n="allFilter">Barchasi</button>
+          <button class="chip" data-sub="ko'ylak" data-i18n="subShirt">Ko'ylak</button>
+          <button class="chip" data-sub="kurtka" data-i18n="subJacket">Kurtka</button>
+          <button class="chip" data-sub="kardigan" data-i18n="subCardigan">Kardigan</button>
+          <button class="chip" data-sub="futbolka" data-i18n="subTshirt">Futbolka</button>
+          <button class="chip" data-sub="svitr" data-i18n="subSweater">Svitr</button>
+        </div>
+      </div>
+      <div id="grid-tops" class="product-grid"></div>
+    </section>
+
+    <!-- 3-BO'LIM: Shim va shalvarlar -->
+    <section id="sec-bottoms" class="section-block anim-reveal">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="sec3Title">3. Shim va shalvarlar</h2>
+        <div class="sub-filters" data-section="bottoms">
+          <button class="chip active" data-sub="all" data-i18n="allFilter">Barchasi</button>
+          <button class="chip" data-sub="jinsi" data-i18n="subJeans">Jinsi</button>
+          <button class="chip" data-sub="klassika" data-i18n="subClassic">Klassika</button>
+          <button class="chip" data-sub="yarim klassika" data-i18n="subSemiClassic">Yarim klassika</button>
+          <button class="chip" data-sub="trikotaj" data-i18n="subTriko">Trikotaj</button>
+        </div>
+      </div>
+      <div id="grid-bottoms" class="product-grid"></div>
+    </section>
+
+    <!-- 4-BO'LIM: Oyoq kiyimlar -->
+    <section id="sec-shoes" class="section-block anim-reveal">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="sec4Title">4. Oyoq kiyimlar</h2>
+      </div>
+      <div id="grid-shoes" class="product-grid"></div>
+    </section>
+
+    <!-- 5-BO'LIM: Skidka -->
+    <section id="sec-sale" class="section-block anim-reveal">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="sec5Title">5. Chegirma (Skidka)</h2>
+      </div>
+      <div id="grid-sale" class="product-grid"></div>
+    </section>
+  </main>
+
+  <!-- SAVATCHA MODALI -->
+  <div id="cart-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card glass-panel">
+      <div class="modal-header">
+        <h3 data-i18n="cartTitle">Savatcha</h3>
+        <div class="modal-header-right">
+          <button id="clear-cart-btn" class="danger-btn" type="button" data-i18n="clearCartBtn">Savatchani tozalash</button>
+          <button class="close-modal" data-close="cart-modal">✕</button>
+        </div>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span data-i18n="totalLabel">Jami summa:</span>
+          <strong id="cart-total">0 so'm</strong>
+        </div>
+        <button id="checkout-open-btn" class="primary-btn full-width" type="button" data-i18n="checkoutBtn">
+          Buyurtma berish
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BUYURTMA BERISH MODALI -->
+  <div id="checkout-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card glass-panel">
+      <div class="modal-header">
+        <h3 data-i18n="checkoutTitle">Buyurtmani rasmiylashtirish</h3>
+        <button class="close-modal" data-close="checkout-modal">✕</button>
+      </div>
+
+      <form id="checkout-form" class="form-stack">
+        <label>
+          <span data-i18n="nameLabel">Ismingiz</span>
+          <input type="text" id="order-name" required placeholder="Masalan: Azizbek" />
+        </label>
+
+        <label>
+          <span data-i18n="phoneLabel">Telefon raqamingiz</span>
+          <input type="tel" id="order-phone" required placeholder="+998 90 123 45 67" />
+        </label>
+
+        <div class="payment-choice">
+          <button type="button" id="card-payment-btn" class="secondary-btn full-width" data-i18n="cardPayBtn">
+            Karta raqam bo'yicha to'lov
+          </button>
+
+          <div id="card-number-box" class="card-box hidden">
+            <span data-i18n="cardNumberLabel">Karta raqami:</span>
+            <div class="card-number-value" id="card-number-text">5614 6824 7087 4217</div>
+            <button type="button" id="copy-card-btn" class="glass-btn" data-i18n="copyBtn">Nusxalash</button>
+          </div>
+        </div>
+
+        <button type="submit" class="primary-btn full-width" data-i18n="confirmOrderBtn">
+          Buyurtmani tasdiqlash
+        </button>
+      </form>
+      <p id="order-status-msg" class="status-msg"></p>
+    </div>
+  </div>
+
+  <!-- ADMIN KIRISH VA ADMIN PANEL MODALI -->
+  <div id="admin-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card glass-panel admin-card">
+      <div class="modal-header">
+        <h3 data-i18n="adminPanelTitle">Admin panel</h3>
+        <button class="close-modal" data-close="admin-modal">✕</button>
+      </div>
+
+      <form id="admin-login-form" class="form-stack">
+        <label>
+          <span>Login</span>
+          <input type="text" id="admin-login" required placeholder="Login" />
+        </label>
+        <label>
+          <span>Parol</span>
+          <input type="password" id="admin-pass" required placeholder="Parol" />
+        </label>
+        <button type="submit" class="primary-btn full-width">Kirish</button>
+        <p id="admin-login-error" class="error-text"></p>
+      </form>
+
+      <div id="admin-dashboard" class="hidden">
+        <div class="admin-top-bar">
+          <span class="badge-ok">Kirildi: fozilov</span>
+          <div class="store-toggle-group">
+            <button type="button" id="admin-open-store-btn" class="cyan-btn">Do'kon ochildi</button>
+            <button type="button" id="admin-close-store-btn" class="red-btn">Do'kon yopildi</button>
+          </div>
+          <button type="button" id="admin-logout-btn" class="glass-btn">Chiqish</button>
+        </div>
+
+        <!-- Do'kon ma'lumotlari, manzil, xarita, telefon va Instagram sozlamalari -->
+        <h4 class="admin-subhead">Do'kon ma'lumotlari, xarita, telefon va Instagram</h4>
+        <form id="admin-store-form" class="admin-form-grid">
+          <input type="text" id="store-address-input" required placeholder="Manzil (masalan: Andijon shahar, Milliy tiklanish ko'chasi, 13A)" class="span-2" />
+          <input type="text" id="store-lat-input" required placeholder="Xarita kenglik (Lat, masalan: 40.7775)" />
+          <input type="text" id="store-lon-input" required placeholder="Xarita uzunlik (Lon, masalan: 72.3425)" />
+          <input type="text" id="store-phones-input" required placeholder="Telefonlar (vergul bilan: +998918767066, +998902116565)" class="span-2" />
+          <input type="text" id="store-insta-input" required placeholder="Instagram havolasi" class="span-2" />
+          <div class="span-2 form-actions">
+            <button type="submit" class="primary-btn">Ma'lumotlar va xaritani saqlash</button>
+            <span id="store-save-msg" class="status-msg"></span>
+          </div>
+        </form>
+
+        <!-- Tovar qo'shish / tahrirlash -->
+        <h4 class="admin-subhead">Tovar qo'shish / tahrirlash</h4>
+        <form id="admin-product-form" class="admin-form-grid">
+          <input type="hidden" id="edit-product-id" />
+          <input type="text" id="prod-name" required placeholder="Tovar nomi" />
+          <select id="prod-section" required>
+            <option value="tops">2. Tepa qismi</option>
+            <option value="bottoms">3. Shim va shalvarlar</option>
+            <option value="shoes">4. Oyoq kiyimlar</option>
+          </select>
+          <input type="text" id="prod-subcat" placeholder="Ichki tur (masalan: ko'ylak, jinsi, krossovka)" />
+          <input type="text" id="prod-color" required placeholder="Rangi (masalan: Qora, Ko'k)" />
+          <input type="text" id="prod-city" required placeholder="Ishlab chiqargan shahar" />
+          <input type="number" id="prod-price" required min="0" placeholder="Narxi (so'm)" />
+          <input type="number" id="prod-old-price" min="0" placeholder="Eski narxi (ixtiyoriy)" />
+          <input type="url" id="prod-img" required placeholder="Rasm havolasi (https://...)" />
+          <label class="checkbox-inline">
+            <input type="checkbox" id="prod-sale" />
+            <span>Skidka bo'limiga qo'shish</span>
+          </label>
+          <textarea id="prod-desc" rows="2" placeholder="Tovar haqida ma'lumot" class="span-2"></textarea>
+          <div class="span-2 form-actions">
+            <button type="submit" id="save-prod-btn" class="primary-btn">Saqlash / Qo'shish</button>
+            <button type="button" id="cancel-edit-btn" class="glass-btn hidden">Bekor qilish</button>
+          </div>
+        </form>
+
+        <h4 class="admin-subhead">Mavjud tovarlar</h4>
+        <div id="admin-products-list" class="admin-list"></div>
+
+        <h4 class="admin-subhead">Tushgan buyurtmalar</h4>
+        <div id="admin-orders-list" class="admin-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./index.js"></script>
+</body>
+</html>
